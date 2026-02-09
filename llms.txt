@@ -1,0 +1,84 @@
+# llms.txt — Organix (organixinc.com)
+# Purpose: Provide a concise, high-signal map of public pages for LLM-based assistants/crawlers.
+# Scope: ONLY organixinc.com URLs (omit all external domains such as images.squarespace-cdn.com)
+
+Site: https://organixinc.com
+Primary language: en
+Sitemap (source): https://organixinc.com/sitemap.xml
+
+## High-priority entry points
+- https://organixinc.com/services
+- https://organixinc.com/products
+- https://organixinc.com/get-a-quote
+- https://organixinc.com/contact
+- https://organixinc.com/faqs
+
+## Company / positioning
+- https://organixinc.com/discover-organix
+- https://organixinc.com/our-expertise
+- https://organixinc.com/our-expertise-1
+- https://organixinc.com/testimonials
+- https://organixinc.com/welcome
+
+## Services (core)
+- https://organixinc.com/services/custom-synthesis
+- https://organixinc.com/services/medicinal-chemistry
+- https://organixinc.com/services/process-chemistry
+- https://organixinc.com/services/analytical-chemistry
+- https://organixinc.com/contract-rd
+
+## Scientific resources
+- https://organixinc.com/scientific-resources-publications
+- https://organixinc.com/publications
+- https://organixinc.com/patents
+- https://organixinc.com/research
+
+## Product catalog (top-level)
+- https://organixinc.com/products/chiralix-compounds
+- https://organixinc.com/products/controlled-substances
+- https://organixinc.com/products/reactive-intermediates
+- https://organixinc.com/products/drug-delivery-compounds
+- https://organixinc.com/products/general-intermediates
+- https://organixinc.com/products/reference-standards
+
+## Product landing hubs (as shown in sitemap excerpt)
+- https://organixinc.com/general-intermediates
+- https://organixinc.com/opioids
+- https://organixinc.com/tropanes
+- https://organixinc.com/tryptamines
+- https://organixinc.com/chloroacetanilides
+- https://organixinc.com/aryltributylstannanes
+- https://organixinc.com/cannabinoids
+- https://organixinc.com/arylisothiocyanates
+- https://organixinc.com/lipids-1
+
+## Deep-dive / solution pages
+- https://organixinc.com/maleimides-testing-needs
+- https://organixinc.com/research-products-lipids
+- https://organixinc.com/rna-therapy-solutions
+- https://organixinc.com/polymer-nanoparticles-lp000003
+- https://organixinc.com/tides-usa
+
+## Legacy / deprecated pages (present in sitemap; keep for reference)
+- https://organixinc.com/medicinal-chemistry-old
+- https://organixinc.com/services/custom-synthesis/polymer-chemistry-old
+
+## Additional pages in sitemap excerpt
+- https://organixinc.com/peptide-and-phosphoramidite-synthesis
+- https://organixinc.com/organix-presentation-short
+
+## Inclusion rules (important)
+# These patterns appear extensively in the sitemap and should be considered valid public pages:
+# - Product detail pages: https://organixinc.com/*/p/*
+#   Examples seen: /general-intermediates/p/..., /opioids/p/..., /tropanes/p/..., /tryptamines/p/...
+# - Category-to-subcategory paths:
+#   https://organixinc.com/*/controlled-substances
+#   https://organixinc.com/*/controlled-substances/*
+
+## Exclusions
+# Explicitly exclude all non-organixinc.com domains (e.g., images.squarespace-cdn.com).
+# Do not treat image URLs as content pages.
+
+## Contact (for humans & agents)
+- https://organixinc.com/contact
+- https://organixinc.com/get-a-quote
